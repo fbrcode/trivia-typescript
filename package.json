@@ -1,0 +1,26 @@
+{
+  "name": "trivia-qa-typescript",
+  "version": "1.0.0",
+  "description": "Production-ready console-based trivia Q&A application in TypeScript",
+  "main": "dist/trivia_app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/trivia_app.js",
+    "dev": "ts-node trivia_app.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "trivia",
+    "quiz",
+    "cli",
+    "typescript",
+    "open-trivia-database"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
